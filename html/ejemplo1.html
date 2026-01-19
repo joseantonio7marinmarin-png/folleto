@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+</head>
+      <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+
+
+            background: linear-gradient(
+                to bottom,
+                #1e90ff 50%,  /* azul */
+                #2e8b57 50%   /* verde */
+            );
+
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h1 {
+            color: white;
+            margin-top: 30px;
+            text-shadow: 2px 2px 4px black;
+        }
+
+        .contenedor {
+            position: relative;
+            width: 80%;
+            margin-top: 40px;
+        }
+
+        .rueda {
+            position: absolute;
+            top: -60px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 120px;
+            height: 120px;
+            z-index: 1;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: rgba(255, 255, 255, 0.95);
+            z-index: 2;
+            position: relative;
+        }
+
+        th, td {
+            border: 2px solid black;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #e60026; /* rojo */
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Horario Semanal</h1>
+
+    <div class="contenedor">
+
+        <svg class="rueda" viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="45" fill="none" stroke="#e60026" stroke-width="8"/>
+            <circle cx="50" cy="50" r="5" fill="#e60026"/>
+
+            <g stroke="#e60026" stroke-width="4">
+                <line x1="50" y1="5" x2="50" y2="95"/>
+                <line x1="5" y1="50" x2="95" y2="50"/>
+                <line x1="20" y1="20" x2="80" y2="80"/>
+                <line x1="80" y1="20" x2="20" y2="80"/>
+            </g>
+        </svg>
+
+        <table>
+            <tr>
+                <th>Hora</th>
+                <th>Lunes</th>
+                <th>Martes</th>
+                <th>Miércoles</th>
+                <th>Jueves</th>
+                <th>Viernes</th>
+            </tr>
+            <tr>
+                <td>08:00 - 09:00</td>
+                <td>robo con fuerza</td>
+                <td>cojer prestado un bolso</td>
+                <td>cobrar la vital</td>
+                <td>cojer prestado la moto de un payo</td>
+                <td>artes marciales</td>
+            </tr>
+            <tr>
+                <td>09:00 - 10:00</td>
+                <td>robo con fuerza</td>
+                <td>cojer prestado un bolso</td>
+                <td>cobrar la vital</td>
+                <td>cojer prestado la moto de un payo</td>
+                <td>artes marciales</td>
+            </tr>
+        </table>
+
+    </div>
+
+</body>
+</html>
+<meta charset="UTF-8">
+<meta name="viewport" content="width"=devic>
+<title pagina web gitanica></title>
+
+    <head>
+
+        
+<button onclick="document.getElementById('musica').play()">
+    🎵 Reproducir música
+</button>
+
+<audio id="musica" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+</audio>
+><body>
+<h1>os sus camelo su primico</h1>
+<h2>esto es mi pagina web gitanica escrita en calo modernico</h2>
+<h3>esto es un ejemplo de mi tio manuel que esta en el talego</h3>
+<img src="C:\Users\Usuario\Documents\imagen html/brrgitano.png"  width="400" height="500">
+<h1>aqui teneis mi orario aqui adentro payicos</h1>
+<table class="clases modulo 3"></table>
+<tr class="primera semana del año dia"></tr>
+    <tr class="L"></tr>
+    <tr class="M"></tr>
+    <tr class="X"></tr>
+    <tr class="J"></tr>
+    <tr class="V"></tr>
+
+
